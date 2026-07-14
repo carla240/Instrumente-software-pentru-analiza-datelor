@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_inditex_analiza",
+  "source_file": "Proiect Pachete Software/Proiect.sas",
+  "source_blob_sha": "b0444e61a6681dd27f898925124a7a87586b20e8",
+  "source_commit": "fbed9d6e1b0c5613a61ce6dac20e4f80d8560b71",
+  "notes": "Financial analysis of Inditex Romania: PROC FORMAT value ranges, PROC SORT, retain-based conditional counting, three subset DATA steps, SAS functions (mean/abs/round/max/sum), PROC SQL three-way INNER JOIN, and an array-based mean/above-average pass. Original infile read a hardcoded SAS OnDemand CSV path (/home/u64229639/sasuser.v94/Inditex_Romania.csv); substituted the repo's own 'Inditex Romania SRL.csv' rows (17 years, 2007-2023) as an inline DATALINES block so the bundle is self-contained for the runner. All downstream logic, variable names, PROC options and titles unchanged."
+}

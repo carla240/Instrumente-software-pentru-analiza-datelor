@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-07-14T05:18:00Z",
+  "_captured_run_id": "r_5a99033af87e4ff1ae35bdbafce09a07",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Read 17 rows from DATALINES.",
+    "NOTE: FORMAT valoare defined (3 ranges).",
+    "NOTE: Wrote eficienta_financiara (16 rows, 9 columns).",
+    "NOTE: Table combinat_final created.",
+    "NOTE: Wrote masiv_CA (1 rows, 2 columns)."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}
